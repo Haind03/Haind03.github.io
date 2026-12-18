@@ -14,7 +14,6 @@
   name: CSCV 2025, Cybersecurity Student Contest Vietnam, Bracket B Jeopardy (team PTIT.0verflow)
   result: 2ND PRIZE
   badge: silver
-  post: /posts/ctf-cscv-2025/
 - date: "2025"
   name: Flare-On 12, Mandiant's reverse engineering challenge
   result: FINISHER
@@ -22,12 +21,10 @@
 - date: Sep 2025
   name: Digital Dragons CTF 2025, Da Nang (Jeopardy, team BlueCyber_Intern)
   result: CONSOLATION
-  post: /posts/ctf-digital-dragons-2025/
 - date: Jul 2025
   name: HackTheon Sejong 2025, international collegiate final, South Korea
   result: TOP 10
   badge: acc
-  post: /posts/ctf-hacktheon-sejong-2025/
 - date: "2024"
   name: Flare-On 11, Mandiant's reverse engineering challenge
   result: FINISHER
@@ -36,17 +33,13 @@
   name: ASEAN Student Contest on Information Security, Attack-Defense final (team PTIT.Celebi)
   result: 3RD PRIZE
   badge: bronze
-  post: /posts/ctf-asean-2024-attack-defense/
 - date: Nov 2023
   name: ASEAN Student Contest on Information Security, Attack-Defense final (team PTIT.Sn0rlax)
   result: CONSOLATION
-  post: /posts/ctf-asean-2023-first-attack-defense/
 - date: Oct 2023
   name: PTIT CTF 2023, Student Information Security Competition, individual Jeopardy
   result: 2ND PRIZE
   badge: silver
-  post: /posts/ctf-ptit-ctf-2023/
 - date: Aug 2022
   name: PTIT CTF 2022, Student Information Security Competition, individual Jeopardy (my first CTF prize)
   result: CONSOLATION
-  post: /posts/ctf-ptit-ctf-2022/
